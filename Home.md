@@ -4,7 +4,9 @@ Welcome to the docker-foswiki wiki!
 
 The following notes assume you have run Foswiki with the following command, configured, installed and enables SolrPlugin:
 
-sudo docker run --rm --name docker-foswiki -idt -p 80:80 -v foswiki_www:/var/www/foswiki:z -v nginx_conf:/etc/nginx/conf.d:z timlegge/docker-foswiki
+1. sudo docker run --rm --name docker-foswiki -idt -p 80:80 -v foswiki_www:/var/www/foswiki:z -v nginx_conf:/etc/nginx/conf.d:z timlegge/docker-foswiki
+
+## Point {SolrPlugin}{Url} to the HostIP as the Solr Docker is accessible there
 
 ## Grant Solr User access to Foswiki Solr Config
 
